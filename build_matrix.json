@@ -1,0 +1,382 @@
+{
+  "release": "0.1.2 RC3",
+  "source_manifest_sha256": "651616e5d7b055224a1ec24dbcb346b6fc06656d4b24648d67ca47f549571eba",
+  "binaries": [
+    {
+      "path": "bin/android/arm64-v8a/libjpl_ephemeris.so",
+      "platform": "android",
+      "architecture": "arm64-v8a",
+      "abi": "C ABI 1",
+      "sha256": "8b00920284ba24962f8c78ffd8ee5c77229f7a23fc22e9f1c7a587d4aa50bedf",
+      "bytes": 2558720
+    },
+    {
+      "path": "bin/android/arm64-v8a/native_acceptance",
+      "platform": "android",
+      "architecture": "arm64-v8a",
+      "abi": "test executable",
+      "sha256": "e8b007f9f7a0848ecbb11a4c2cc7ec5e5b691bd5e8492102eb8ea7ba16eacaa6",
+      "bytes": 96880
+    },
+    {
+      "path": "bin/android/armeabi-v7a/libjpl_ephemeris.so",
+      "platform": "android",
+      "architecture": "armeabi-v7a",
+      "abi": "C ABI 1",
+      "sha256": "f97d67f61fbea901031fa5569f1c94503469255f127e659e6d7014612edeb9db",
+      "bytes": 2008944
+    },
+    {
+      "path": "bin/android/armeabi-v7a/native_acceptance",
+      "platform": "android",
+      "architecture": "armeabi-v7a",
+      "abi": "test executable",
+      "sha256": "73a0c7d601015dc90f99261741f088e91f322327a8dd5ffcbe077f641d941d81",
+      "bytes": 63420
+    },
+    {
+      "path": "bin/android/x86/libjpl_ephemeris.so",
+      "platform": "android",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "8a372e4f6a2dca81480d103bc7494cbed0b924148688db1eaf7f19248c461430",
+      "bytes": 2266872
+    },
+    {
+      "path": "bin/android/x86/native_acceptance",
+      "platform": "android",
+      "architecture": "x86",
+      "abi": "test executable",
+      "sha256": "ba5b1982c601b503a813f25f824d4ddee40ed8f9188597caba5c7b80d4abad5c",
+      "bytes": 90292
+    },
+    {
+      "path": "bin/android/x86_64/libjpl_ephemeris.so",
+      "platform": "android",
+      "architecture": "x86_64",
+      "abi": "C ABI 1",
+      "sha256": "d2c6fc3f842773ba3208ca1af038086f18cd954f4cd68bae44a3c9a0d6d2fe54",
+      "bytes": 2426232
+    },
+    {
+      "path": "bin/android/x86_64/native_acceptance",
+      "platform": "android",
+      "architecture": "x86_64",
+      "abi": "test executable",
+      "sha256": "9d656f64d5e1d81e203d332f1c97dff61df49061891cc2c4db350c53b45a6502",
+      "bytes": 95328
+    },
+    {
+      "path": "bin/linux-arm64/_jpl_ephemeris.cpython-313-aarch64-linux-gnu.so",
+      "platform": "linux",
+      "architecture": "arm64",
+      "abi": "CPython 3.13",
+      "sha256": "59f2b8fd79ac33c31cf89525c48805e67f07d40449507b4620d308016c0f1ee9",
+      "bytes": 156376
+    },
+    {
+      "path": "bin/linux-arm64/libjpl_ephemeris.so",
+      "platform": "linux",
+      "architecture": "arm64",
+      "abi": "C ABI 1",
+      "sha256": "07b884b97ddbb281e383e93a0c9ce312c14f72f20d1cd29952f0f7d481f5b3d0",
+      "bytes": 153320
+    },
+    {
+      "path": "bin/linux-arm64/libjpl_ephemeris.so.1",
+      "platform": "linux",
+      "architecture": "arm64",
+      "abi": "C ABI 1",
+      "sha256": "07b884b97ddbb281e383e93a0c9ce312c14f72f20d1cd29952f0f7d481f5b3d0",
+      "bytes": 153320
+    },
+    {
+      "path": "bin/linux-arm64/native_acceptance",
+      "platform": "linux",
+      "architecture": "arm64",
+      "abi": "test executable",
+      "sha256": "d8cfcc58c92957e18b6fd633e06352dae93087e28b09e5dd8ec7295424a24778",
+      "bytes": 72128
+    },
+    {
+      "path": "bin/linux-i386/_jpl_ephemeris.cpython-313-i386-linux-gnu.so",
+      "platform": "linux",
+      "architecture": "i386",
+      "abi": "CPython 3.13",
+      "sha256": "5935bb69776673534d5d67fdccd7f827aa2018c544b6ddff31e634c43b338817",
+      "bytes": 135920
+    },
+    {
+      "path": "bin/linux-i386/libjpl_ephemeris.so",
+      "platform": "linux",
+      "architecture": "i386",
+      "abi": "C ABI 1",
+      "sha256": "a42365b403486a6651d7b97f6d4c19194019179e64f7e756fb4720962dc1a9d8",
+      "bytes": 129516
+    },
+    {
+      "path": "bin/linux-i386/libjpl_ephemeris.so.1",
+      "platform": "linux",
+      "architecture": "i386",
+      "abi": "C ABI 1",
+      "sha256": "a42365b403486a6651d7b97f6d4c19194019179e64f7e756fb4720962dc1a9d8",
+      "bytes": 129516
+    },
+    {
+      "path": "bin/linux-i386/native_acceptance",
+      "platform": "linux",
+      "architecture": "i386",
+      "abi": "test executable",
+      "sha256": "181ed1a759c6d2021beb7baa09bf11e488235abf77603b5e026883c42478267b",
+      "bytes": 28356
+    },
+    {
+      "path": "bin/linux-x86_64-erfa/_jpl_ephemeris.cpython-313-x86_64-linux-gnu.so",
+      "platform": "linux",
+      "architecture": "x86_64-erfa",
+      "abi": "CPython 3.13",
+      "sha256": "7a6308c8907729c67b3aba92fc691b2b1868c1336ccc5079bbae7e0a0c375621",
+      "bytes": 135592
+    },
+    {
+      "path": "bin/linux-x86_64-erfa/libjpl_ephemeris.so",
+      "platform": "linux",
+      "architecture": "x86_64-erfa",
+      "abi": "C ABI 1",
+      "sha256": "be5113edf295a4c8fbf2d763641de7fee820f2ff38e1f050e45b5adab92101bf",
+      "bytes": 124376
+    },
+    {
+      "path": "bin/linux-x86_64-erfa/libjpl_ephemeris.so.1",
+      "platform": "linux",
+      "architecture": "x86_64-erfa",
+      "abi": "C ABI 1",
+      "sha256": "be5113edf295a4c8fbf2d763641de7fee820f2ff38e1f050e45b5adab92101bf",
+      "bytes": 124376
+    },
+    {
+      "path": "bin/linux-x86_64/_jpl_ephemeris.cpython-313-x86_64-linux-gnu.so",
+      "platform": "linux",
+      "architecture": "x86_64",
+      "abi": "CPython 3.13",
+      "sha256": "fda6632dbb0523428c85c660db59e9c9611cd4352ced5f5b49e70446fffe72ac",
+      "bytes": 143784
+    },
+    {
+      "path": "bin/linux-x86_64/libjpl_ephemeris.so",
+      "platform": "linux",
+      "architecture": "x86_64",
+      "abi": "C ABI 1",
+      "sha256": "dc925a34bab24ba72b9469a0ee9b6f06fc14b589995e975ae288856782e4a17b",
+      "bytes": 132592
+    },
+    {
+      "path": "bin/linux-x86_64/libjpl_ephemeris.so.1",
+      "platform": "linux",
+      "architecture": "x86_64",
+      "abi": "C ABI 1",
+      "sha256": "dc925a34bab24ba72b9469a0ee9b6f06fc14b589995e975ae288856782e4a17b",
+      "bytes": 132592
+    },
+    {
+      "path": "bin/linux-x86_64/native_acceptance",
+      "platform": "linux",
+      "architecture": "x86_64",
+      "abi": "test executable",
+      "sha256": "3e2ed3c307d5d2138459a5c4a3481de07f72aad07e756ce10335bb4bef669dd2",
+      "bytes": 29672
+    },
+    {
+      "path": "bin/windows/x64/cp311/_jpl_ephemeris.cp311-win_amd64.pyd",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "CPython 3.11",
+      "sha256": "d5ecfdf5a48cf59a0652b230fbe45507e169d4b400d05846e9bf54b063766bd7",
+      "bytes": 133120
+    },
+    {
+      "path": "bin/windows/x64/cp311/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "0f628c960b137e1605c9b9898265a5c8023b4ae076965738f398b95be0582b98",
+      "bytes": 126976
+    },
+    {
+      "path": "bin/windows/x64/cp311/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "d78c0184c61bce2227dab0ee41d9730251603e5ceb26381b798014d6dbf80f47",
+      "bytes": 4922
+    },
+    {
+      "path": "bin/windows/x64/cp312/_jpl_ephemeris.cp312-win_amd64.pyd",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "CPython 3.12",
+      "sha256": "626df97b021e12bcd9e202c62806923bb8105b605de2f304681d98b9652b96fd",
+      "bytes": 133120
+    },
+    {
+      "path": "bin/windows/x64/cp312/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "339408bb533e36cdf9b9127a346c4efd770d7a30d2176fc7f4c5b682491a8ba9",
+      "bytes": 126976
+    },
+    {
+      "path": "bin/windows/x64/cp312/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "d78c0184c61bce2227dab0ee41d9730251603e5ceb26381b798014d6dbf80f47",
+      "bytes": 4922
+    },
+    {
+      "path": "bin/windows/x64/cp313/_jpl_ephemeris.cp313-win_amd64.pyd",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "CPython 3.13",
+      "sha256": "770f69bbe6928bf2bd08626173f9675189997c628a04f4c792cc9143325c39d3",
+      "bytes": 133120
+    },
+    {
+      "path": "bin/windows/x64/cp313/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "6b9e05d5ccc691821644627f83bcbf4429b557dbedce2bc58f0b51806558b24b",
+      "bytes": 126976
+    },
+    {
+      "path": "bin/windows/x64/cp313/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "d78c0184c61bce2227dab0ee41d9730251603e5ceb26381b798014d6dbf80f47",
+      "bytes": 4922
+    },
+    {
+      "path": "bin/windows/x64/cp314/_jpl_ephemeris.cp314-win_amd64.pyd",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "CPython 3.14",
+      "sha256": "38d144b1fb3c1419d224dc8be024a4d7bea827e0e7f7077ae88dff3cc1188772",
+      "bytes": 133120
+    },
+    {
+      "path": "bin/windows/x64/cp314/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "12007c58c169e61682a97f726b0bce11d5ee3e50a89352ab0078689d6440e475",
+      "bytes": 126976
+    },
+    {
+      "path": "bin/windows/x64/cp314/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x64",
+      "abi": "C ABI 1",
+      "sha256": "d78c0184c61bce2227dab0ee41d9730251603e5ceb26381b798014d6dbf80f47",
+      "bytes": 4922
+    },
+    {
+      "path": "bin/windows/x86/cp311/_jpl_ephemeris.cp311-win32.pyd",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "CPython 3.11",
+      "sha256": "8941e84b5cfcc7e7b2e98f107541e43a6a7ae591b7f18291950a172d91342e31",
+      "bytes": 117760
+    },
+    {
+      "path": "bin/windows/x86/cp311/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "22260ffdaae537dca488596359b8e440be227f72f4a0ba035d4e14e4c5ed815b",
+      "bytes": 113152
+    },
+    {
+      "path": "bin/windows/x86/cp311/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "09946473910964b081b25dd9c2c3cb3569078395b9addbf251c04d518e1806b7",
+      "bytes": 4990
+    },
+    {
+      "path": "bin/windows/x86/cp312/_jpl_ephemeris.cp312-win32.pyd",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "CPython 3.12",
+      "sha256": "f01548bdb15a29e71a84b808980c0cf7f95603de23e383bc545411664c75f410",
+      "bytes": 117760
+    },
+    {
+      "path": "bin/windows/x86/cp312/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "8155417a3a2e87d3ffa2dc5947083af50588643713ac152c7a50dcec5a73cd4f",
+      "bytes": 113152
+    },
+    {
+      "path": "bin/windows/x86/cp312/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "09946473910964b081b25dd9c2c3cb3569078395b9addbf251c04d518e1806b7",
+      "bytes": 4990
+    },
+    {
+      "path": "bin/windows/x86/cp313/_jpl_ephemeris.cp313-win32.pyd",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "CPython 3.13",
+      "sha256": "274d0ae293c3eafe9c0305e3a4ce79025779e63c56abde83227e76c03c63396f",
+      "bytes": 117760
+    },
+    {
+      "path": "bin/windows/x86/cp313/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "d8454951e2d017fdcda82fae9e053ebb880df308bd9de9e6cb122d71d997f65a",
+      "bytes": 113152
+    },
+    {
+      "path": "bin/windows/x86/cp313/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "09946473910964b081b25dd9c2c3cb3569078395b9addbf251c04d518e1806b7",
+      "bytes": 4990
+    },
+    {
+      "path": "bin/windows/x86/cp314/_jpl_ephemeris.cp314-win32.pyd",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "CPython 3.14",
+      "sha256": "e05054479e16d1b2c048fa2d13f9c0946aa226a980623cf14c5f8da74d44ff1f",
+      "bytes": 117760
+    },
+    {
+      "path": "bin/windows/x86/cp314/jpl_ephemeris.dll",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "98ddf8676cc693f8cdb69198c0ead504c2992c8128571d98082ac6378acffadd",
+      "bytes": 113152
+    },
+    {
+      "path": "bin/windows/x86/cp314/jpl_ephemeris.lib",
+      "platform": "windows",
+      "architecture": "x86",
+      "abi": "C ABI 1",
+      "sha256": "09946473910964b081b25dd9c2c3cb3569078395b9addbf251c04d518e1806b7",
+      "bytes": 4990
+    }
+  ]
+}

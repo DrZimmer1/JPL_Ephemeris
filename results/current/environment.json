@@ -1,0 +1,41 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "swisseph": "2.10.03",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "php": "PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)",
+  "cmake": "cmake version 3.31.6",
+  "data": {
+    "de440.bsp": {
+      "bytes": 119799808,
+      "sha256": "a4ce9bf9b3282becc9f4b2ac3cebe03a2ae7599981aabd7265fd8482fff7c4b5"
+    },
+    "de432s.bsp": {
+      "bytes": 10895360,
+      "sha256": "363f32e14f5255359ac32c4d38080cf28ab55564a5e16696a75f63394b666e9b"
+    },
+    "chiron_1850-01-01_2150-01-01.bsp": {
+      "bytes": 5417984,
+      "sha256": "90b1d26675812a328c142b681f6c67d2b74c17bf3081a0938625bf0656088149"
+    },
+    "de442s.bsp": {
+      "bytes": 32701440,
+      "sha256": "54d97562a5b094d298b1b8eafa5a2e17e3e010ce85e1a366d07f003ad159323c"
+    },
+    "de440s.bsp": {
+      "bytes": 32726016,
+      "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2"
+    },
+    "de440.eph": {
+      "bytes": 102272352,
+      "sha256": "29915576d0a6555766b99485ac3056ee415e86df4fce282611c31afb329ad062"
+    }
+  },
+  "orientation": "IAU2006/2000B",
+  "build_type": "Release",
+  "optional_erfa": false,
+  "release": "0.1.1 RC2",
+  "source_manifest_sha256": "db7a01700125da3302162e8e0e143b8c5e387899def114497a10995e54d00bdd"
+}

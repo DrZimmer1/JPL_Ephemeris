@@ -1,0 +1,151 @@
+{
+    "venus": {
+        "longitude": 72.73696790079127,
+        "latitude": -0.17333477432458977,
+        "declination": 22.15386844417055,
+        "speed": 1.2285409131655276,
+        "retrograde": false
+    },
+    "moon": {
+        "longitude": 132.38812097647386,
+        "latitude": -3.5095376599160555,
+        "declination": 13.715048740400528,
+        "speed": 14.465142692946385,
+        "retrograde": false
+    },
+    "true_node": {
+        "longitude": 270.7275349981742,
+        "latitude": 0,
+        "declination": -23.438221169452095,
+        "speed": 0.01882088613587766,
+        "retrograde": false
+    }
+}
+{
+    "sun": {
+        "longitude": 74.98847608408494,
+        "latitude": -0.00010380805145541417,
+        "declination": 22.595032346493557,
+        "speed": 0.9573136420257803,
+        "retrograde": false
+    },
+    "moon": {
+        "longitude": 132.38812097647386,
+        "latitude": -3.5095376599160555,
+        "declination": 13.715048740400528,
+        "speed": 14.465142692946385,
+        "retrograde": false
+    },
+    "mercury": {
+        "longitude": 80.82506932348659,
+        "latitude": 1.3218895551978225,
+        "declination": 24.44148983688787,
+        "speed": 2.1614944089235792,
+        "retrograde": false
+    },
+    "venus": {
+        "longitude": 72.73696790079127,
+        "latitude": -0.17333477432458977,
+        "declination": 22.15386844417055,
+        "speed": 1.2285409131655276,
+        "retrograde": false
+    },
+    "mars": {
+        "longitude": 23.138758405194203,
+        "latitude": -1.2813769723093988,
+        "declination": 7.802572304550894,
+        "speed": 0.7467051963633285,
+        "retrograde": false
+    },
+    "jupiter": {
+        "longitude": 156.48045680426517,
+        "latitude": 1.1866528647915602,
+        "declination": 10.236406791676725,
+        "speed": 0.09958514638124005,
+        "retrograde": false
+    },
+    "saturn": {
+        "longitude": 318.4385850147375,
+        "latitude": -0.878121818326277,
+        "declination": -16.136938315746338,
+        "speed": -0.012792295305148868,
+        "retrograde": true
+    },
+    "uranus": {
+        "longitude": 287.2502905404271,
+        "latitude": -0.4241213053668896,
+        "declination": -22.748061139706472,
+        "speed": -0.03188255802871762,
+        "retrograde": true
+    },
+    "neptune": {
+        "longitude": 288.42869719819254,
+        "latitude": 0.751147538192389,
+        "declination": -21.42803118846337,
+        "speed": -0.021292943796032165,
+        "retrograde": true
+    },
+    "pluto": {
+        "longitude": 230.9166275258246,
+        "latitude": 15.197315432873392,
+        "declination": -3.2945399747215567,
+        "speed": -0.02480948584151128,
+        "retrograde": true
+    },
+    "chiron": {
+        "longitude": 126.37800402585572,
+        "latitude": -6.389233796421264,
+        "declination": 12.484942724842238,
+        "speed": 0.09168948618696933,
+        "retrograde": false
+    },
+    "mean_node": {
+        "longitude": 271.52355507265975,
+        "latitude": 0,
+        "declination": -23.43144199596897,
+        "speed": -0.05294251422428253,
+        "retrograde": true
+    },
+    "true_node": {
+        "longitude": 270.7275349981742,
+        "latitude": 0,
+        "declination": -23.438221169452095,
+        "speed": 0.01882088613587766,
+        "retrograde": false
+    },
+    "mean_lilith": {
+        "longitude": 315.0913601023689,
+        "latitude": 3.551281088552461,
+        "declination": -12.912524987814585,
+        "speed": 0.11138299993767801,
+        "retrograde": false
+    },
+    "true_lilith": {
+        "longitude": 291.37008417880105,
+        "latitude": 1.8629802720696247,
+        "declination": -19.902463515756356,
+        "speed": -1.260468844229841,
+        "retrograde": true
+    },
+    "interpolated_lilith": {
+        "longitude": 318.7714884968915,
+        "latitude": 3.9243420367744166,
+        "declination": -11.46471404172648,
+        "speed": 0.17713245149905646,
+        "retrograde": false
+    },
+    "mean_south_node": {
+        "longitude": 91.52355507265978,
+        "latitude": -0,
+        "declination": 23.43144199596897,
+        "speed": -0.052942514219507686,
+        "retrograde": true
+    },
+    "true_south_node": {
+        "longitude": 90.72753499817416,
+        "latitude": -0,
+        "declination": 23.438221169452095,
+        "speed": 0.018820886146791595,
+        "retrograde": false
+    }
+}

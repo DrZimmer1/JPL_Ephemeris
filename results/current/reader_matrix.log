@@ -1,0 +1,4 @@
+de432s {'states': 15386, 'max_position_error_km': 4.76837158203125e-07, 'max_velocity_error_km_s': 2.2000351569001506e-14, 'coverage_checks': 42, 'memory_paged': 'bit-identical', 'md5': 'd66c2153188958472fec67016b4b4e7a'}
+de440s {'states': 15470, 'max_position_error_km': 4.76837158203125e-07, 'max_velocity_error_km_s': 2.1773961606419445e-14, 'coverage_checks': 42, 'memory_paged': 'bit-identical', 'md5': '3917ee56769db332790c751e2168843d'}
+de440 {'states': 15512, 'max_position_error_km': 4.76837158203125e-07, 'max_velocity_error_km_s': 2.1390168887322673e-14, 'coverage_checks': 42, 'memory_paged': 'bit-identical', 'md5': 'c9d581bfd84209dbeee8b1583939b148'}
+de442s {'states': 15288, 'max_position_error_km': 4.76837158203125e-07, 'max_velocity_error_km_s': 2.161031364628563e-14, 'coverage_checks': 42, 'memory_paged': 'bit-identical', 'md5': 'cc49327e06088124c0e39d8dde9f0b58'}

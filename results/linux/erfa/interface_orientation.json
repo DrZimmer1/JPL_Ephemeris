@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "c_python_comparisons": 432,
+  "max_errors": {
+    "position_km": 0.0,
+    "velocity_km_s": 0.0,
+    "angle_deg": 0.0,
+    "speed_deg_day": 0.0
+  },
+  "direct_erfa_orientation_checks": 176,
+  "orientation_max_deg": 5.684341886080802e-14
+}

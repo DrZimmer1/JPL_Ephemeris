@@ -1,0 +1,19 @@
+JPL Ephemeris — author and maintainer: DrZimmer
+Copyright (c) 2026 DrZimmer
+Contact: DrZimmer@yandex.ru
+Telegram: https://t.me/DrZimmer
+
+The MIT license explicitly permits use in any project, including proprietary,
+closed-source and commercial products, with no obligation to publish their
+source code. Preserve the author/copyright and permission notices in all
+copies or substantial portions of the software. See LICENSE.
+Third-party components retain their own notices and terms.
+
+Автор и сопровождающий проекта: DrZimmer.
+Разрешено использование в любых проектах, включая закрытые и коммерческие,
+без обязательства раскрывать их исходный код. Условие — сохранение уведомления
+об авторе, авторских правах и текста лицензии в копиях или существенных частях
+библиотеки. У сторонних компонентов сохраняются собственные условия.
+
+GitHub profile: https://github.com/DrZimmer1
+Project: https://github.com/DrZimmer1/JPL_Ephemeris

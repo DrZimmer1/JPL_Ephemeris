@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "swe_rows": 31995,
+  "solar_rows": 1154,
+  "reader_states": 61656,
+  "php_checks": 6000,
+  "stations": 71
+}

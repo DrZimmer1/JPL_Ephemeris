@@ -1,0 +1,10 @@
+-- Install configuration: "Release"
+-- Installing: /tmp/jpl_rc2_install/lib/libjpl_ephemeris.so.0.1.1
+-- Up-to-date: /tmp/jpl_rc2_install/lib/libjpl_ephemeris.so.1
+-- Up-to-date: /tmp/jpl_rc2_install/lib/libjpl_ephemeris.so
+-- Up-to-date: /tmp/jpl_rc2_install/lib/libjpl_core.a
+-- Installing: /tmp/jpl_rc2_install/include/jpl_c.h
+-- Up-to-date: /tmp/jpl_rc2_install/include/spk_reader.hpp
+-- Up-to-date: /tmp/jpl_rc2_install/include/astronomy.hpp
+-- Installing: /tmp/jpl_rc2_install/python/_jpl_ephemeris.cpython-313-x86_64-linux-gnu.so
+-- Up-to-date: /tmp/jpl_rc2_install/python/jpl_ephemeris.py

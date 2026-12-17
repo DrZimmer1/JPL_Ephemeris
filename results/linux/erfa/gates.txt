@@ -1,0 +1,1 @@
+PASS: check_swe 31995 rows; check_solar 1154 rows. Station default-model gate not applied: ERFA is a different model.

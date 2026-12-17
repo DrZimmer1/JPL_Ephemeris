@@ -1,0 +1,1 @@
+{'states': 2400, 'points': 3600, 'max': {'position_km': 5.960464477539063e-08, 'velocity_km_s': 1.1102230246251565e-16, 'angle_deg': 8.881784197001252e-16, 'speed_deg_day': 0.0}, 'retro_mismatches': 0}
